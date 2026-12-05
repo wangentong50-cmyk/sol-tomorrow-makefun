@@ -4,6 +4,8 @@
 // Call: relief rally toward $60 as dip buyers step in off the $52 low,
 // invalidated if $52 breaks again. Two sentences, price + thesis +
 // invalidation level, as the judge brief requires.
+// Revision (review pass): re-checked the 300-char gate locally — 234 chars,
+// price and invalidation level unchanged.
 // Writes one original SOL call to /output/entry.txt.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
